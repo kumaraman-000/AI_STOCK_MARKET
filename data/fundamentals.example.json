@@ -1,0 +1,15 @@
+{
+  "RELIANCE": {
+    "market_cap": null,
+    "roe": null,
+    "pe_ratio": null,
+    "eps_ttm": null,
+    "pb_ratio": null,
+    "dividend_yield": null,
+    "industry_pe": null,
+    "book_value": null,
+    "debt_to_equity": null,
+    "face_value": null,
+    "source": "replace with your real data source"
+  }
+}

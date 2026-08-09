@@ -1,0 +1,2 @@
+"""AI trading assistant package."""
+
